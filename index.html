@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elite Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Elite Store</h1>
+
+<nav>
+<button onclick="showPage('home')">Home</button>
+<button onclick="showPage('apple')">Apple</button>
+<button onclick="showPage('samsung')">Samsung</button>
+<button onclick="showPage('xiaomi')">Xiaomi</button>
+<button onclick="showPage('cars')">Carros</button>
+<button onclick="showPage('tech')">Tecnologia</button>
+<button onclick="showPage('houses')">Casas</button>
+</nav>
+</header>
+
+<main>
+
+<section id="home" class="page active">
+<h2>Bem vindo à Elite Store</h2>
+<p>Vitrine premium de tecnologia, carros e imóveis de luxo</p>
+</section>
+
+<section id="apple" class="page">
+<h2>Apple</h2>
+<div class="grid">
+
+<div class="card"><h3>iPhone 15 Pro</h3><p>€1199</p><button>Comprar</button></div>
+<div class="card"><h3>MacBook Pro M3</h3><p>€2499</p><button>Comprar</button></div>
+<div class="card"><h3>Apple Watch Ultra</h3><p>€899</p><button>Comprar</button></div>
+<div class="card"><h3>AirPods Pro</h3><p>€299</p><button>Comprar</button></div>
+
+</div>
+</section>
+
+<section id="samsung" class="page">
+<h2>Samsung</h2>
+<div class="grid">
+
+<div class="card"><h3>Galaxy S24 Ultra</h3><p>€1399</p><button>Comprar</button></div>
+<div class="card"><h3>Galaxy Z Fold 5</h3><p>€1799</p><button>Comprar</button></div>
+<div class="card"><h3>Galaxy Watch 6</h3><p>€399</p><button>Comprar</button></div>
+
+</div>
+</section>
+
+<section id="xiaomi" class="page">
+<h2>Xiaomi</h2>
+<div class="grid">
+
+<div class="card"><h3>Xiaomi 14 Pro</h3><p>€999</p><button>Comprar</button></div>
+<div class="card"><h3>Redmi Note 13 Pro</h3><p>€399</p><button>Comprar</button></div>
+<div class="card"><h3>Xiaomi Smart Band 8</h3><p>€59</p><button>Comprar</button></div>
+
+</div>
+</section>
+
+<section id="cars" class="page">
+<h2>Carros</h2>
+<div class="grid">
+
+<div class="card"><h3>Tesla Model S</h3><p>€89000</p><button>Detalhes</button></div>
+<div class="card"><h3>BMW M4</h3><p>€75000</p><button>Detalhes</button></div>
+<div class="card"><h3>Audi RS7</h3><p>€110000</p><button>Detalhes</button></div>
+
+</div>
+</section>
+
+<section id="tech" class="page">
+<h2>Tecnologia</h2>
+<div class="grid">
+
+<div class="card"><h3>PC RTX 4090</h3><p>€3500</p><button>Comprar</button></div>
+<div class="card"><h3>Monitor 4K 240Hz</h3><p>€799</p><button>Comprar</button></div>
+<div class="card"><h3>Drone 8K</h3><p>€1200</p><button>Comprar</button></div>
+
+</div>
+</section>
+
+<section id="houses" class="page">
+<h2>Casas</h2>
+<div class="grid">
+
+<div class="card"><h3>Villa Portugal</h3><p>€950000</p><button>Ver</button></div>
+<div class="card"><h3>Apartamento Lisboa</h3><p>€420000</p><button>Ver</button></div>
+<div class="card"><h3>Casa Algarve</h3><p>€780000</p><button>Ver</button></div>
+
+</div>
+</section>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
